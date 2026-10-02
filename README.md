@@ -11,8 +11,6 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/randomcontain
   -sDEVICE=pdfwrite -o output.pdf input.ps
 ```
 
-The same images can also be pulled as `randomcontainers.com/ghostscript`.
-
 Render every page of a PDF to a 150 dpi PNG:
 
 ```sh
